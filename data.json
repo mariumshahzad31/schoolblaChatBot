@@ -1,0 +1,53 @@
+{
+  "name": "Beacon Light Academy",
+  "established": 1986,
+  "description": "Beacon Light Academy (BLA) is a private, co-educational English-medium O & A Levels school in Karachi, Pakistan, offering Edexcel curriculum only.",
+
+  "website": "https://beaconlightacademy.edu.pk/",
+
+  "curriculum": "Edexcel (Pearson UK) for IGCSE and A Levels only. No Sindh Board, no Cambridge.",
+
+  "campuses": {
+    "Gulshan-e-Iqbal": "Block 7, E-24, Karachi.",
+    "Gulshan-e-Maymar": "Sector T-2 / T-4, Karachi.",
+    "Gulzar-e-Hijri": "Near Block 11, Karachi."
+  },
+
+  "contact": {
+    "primary_phone": "+92 21-36832016",
+    "primary_email": "beaconlightacademy@live.com",
+    "director_email": "yasminqazi@beaconlightacademy.edu.pk",
+    "accounts_email": "accounts@beaconlightacademy.edu.pk",
+    "whatsapp": "0334-3219836"
+  },
+
+  "phones": [
+    "021-34833851 (Gulshan-e-Iqbal Primary)",
+    "021-34693463 (Gulzar-e-Hijri)",
+    "021-36832016 (Maymar Secondary + A Levels)",
+    "021-36832017 (Maymar Junior)"
+  ],
+
+  "social_media": {
+    "facebook": "facebook.com/BLAMUN.OFFICIAL",
+    "instagram": null
+  },
+
+  "why_choose": [
+    "Recognized Edexcel O & A Levels institution.",
+    "Strong track record of high achievers (Top in World, Asia, Pakistan).",
+    "Modern labs, libraries and dedicated teachers.",
+    "Clean, safe environment with disciplined culture.",
+    "Purpose-built Maymar campus for senior levels."
+  ],
+
+  "faq": {
+    "what_curriculum": "Beacon Light Academy only offers Edexcel-based IGCSE & A Levels. It is NOT affiliated with Sindh Board or Cambridge.",
+
+    "location": "The main campuses are in Gulshan-e-Iqbal, Gulshan-e-Maymar, and Gulzar-e-Hijri in Karachi.",
+
+    "why_its_good": "Because of its focus on conceptual Edexcel learning, structured routines, discipline and academic achievements.",
+
+    "what_levels": "From Nursery upto A Levels."
+  }
+}
